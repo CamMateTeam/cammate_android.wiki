@@ -1,4 +1,4 @@
-### WebRTC 프로토콜이란,    
+### WebRTC(Web Real‐Time Communication) 프로토콜이란,    
 - 오디오 & 비디오 스트리밍과 같은 실시간 통신을 가능하게 해주고,
 - 여러 클라이언트들 사이에 generic 데이터를 보낼 수 있고,
 - peer-to-peer 커넥션을 직접 설립할 수 있게 해주는 프로토콜이다.
